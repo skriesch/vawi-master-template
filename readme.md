@@ -27,6 +27,9 @@ Das Template ist grundsätzlich in 4 Dateien aufgeteilt. Dazu kommen noch einige
 - `content.tex`
 
    Beinhaltet den Hauptteil der Arbeit.
+- abstract.tex
+
+  Beinhaltet eine Kurzzusammenfassung und die Englische Übersetzung als Abstract (für die Masterarbeit).
 - `bibliography.bib`
 
    Literaturreferenzen
@@ -62,8 +65,6 @@ Allgemeines |
 `\keywords` | Schlüsselwörter für Forschungskategorien
 Autor |
 `\author` | Autor der Arbeit
-`\street` | Adresse des Autors
-`\zipcode` | Postleitzahl
 `\city` | Stadt
 `\mtrnr` | Matrikelnummer des Autors
 Gutachter |

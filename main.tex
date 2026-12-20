@@ -14,6 +14,7 @@
 % Allgemeine Variablen
 \renewcommand{\title}{Wissenschaftliches Arbeiten}
 \newcommand{\titleEN}{Scientific work}
+\newcommand{\city}{Fürth}
 \renewcommand{\date}{\today}
 \newcommand{\typeofwork}{Masterarbeit}
 \newcommand{\company}{Muster GmbH}
@@ -120,6 +121,10 @@ eprint=true
 \if\confidential 1
     \input{templates/non_disclosure_agreement.tex}
 \fi
+\newpage
+\IfBeginWith{\typeofwork}{Master}{
+   \input{abstract.tex}                 
+}
 % Inhaltsverzeichnis
 \tableofcontents
 % Falls Abbildungen vorhanden sind, wird ein Verzeichnis eingefügt
